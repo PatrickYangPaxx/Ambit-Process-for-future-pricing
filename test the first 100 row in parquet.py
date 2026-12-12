@@ -23,3 +23,4 @@ print(duckdb.sql(f"""
            count(*) FILTER (WHERE ts_recv < ts_event) AS received_before_event
     FROM '{out.as_posix()}/*.parquet'
 """))
+
